@@ -1,0 +1,4 @@
+.env
+secrets/
+private/
+__pycache__/

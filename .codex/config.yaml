@@ -1,0 +1,34 @@
+version: 1
+
+project:
+  name: fastapi-agent-kit
+  language: python
+  framework: fastapi
+  python_version: "3.11"
+  package_manager: uv
+
+permissions:
+  read:
+    - agent/**
+    - skills/**
+    - prompts/**
+    - README.md
+  write:
+    - app/**
+    - tests/**
+  deny:
+    - .env
+    - .git/**
+    - secrets/**
+    - private/**
+
+behavior:
+  allow_file_move: false
+  allow_mass_refactor: false
+  allow_dependency_install: true
+  allow_delete_files: false
+
+execution:
+  auto_run_tests: false
+  auto_format: false
+  stop_on_error: true
