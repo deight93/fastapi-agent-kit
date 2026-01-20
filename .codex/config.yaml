@@ -14,8 +14,8 @@ permissions:
     - prompts/**
     - README.md
   write:
-    - app/**
-    - tests/**
+    - workspace/**/app/**
+    - workspace/**/tests/**
   deny:
     - .env
     - .git/**
